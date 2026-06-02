@@ -71,6 +71,18 @@ assert_eq!(
 );
 ```
 
+### Build a dictionary from a word list
+
+The `yada` CLI builds a dictionary file from a line-separated word list. Each
+word is associated with its zero-based line number in the input file.
+
+```console
+$ cargo run --release -- words.txt dictionary.da
+```
+
+The CLI sorts the words before building the dictionary. Use `-` as a path to
+read from standard input or write to standard output.
+
 ## Limitations
 
 - The value must be represented as a 31 bit unsigned integer, typed `u32`.
